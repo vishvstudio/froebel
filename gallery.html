@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Froebel School</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- External Assets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="scrolled">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 0;">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="Froebel Logo">
+                <span>FROEBEL SCHOOL</span>
+            </a>
+            <div class="nav-right" style="display: flex; align-items: center; gap: 60px;">
+                <div class="mobile-close" style="position: absolute; top: 30px; right: 30px; font-size: 2rem; cursor: pointer;"><i class="fas fa-times"></i></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions" style="display: flex; gap: 12px; align-items: center;">
+                    <a href="notices.html" class="btn btn-outline" style="padding: 10px 24px; font-size: 0.8rem; border-radius: 100px; color: inherit; border-color: currentColor;">Notices</a>
+                    <a href="admissions.html" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem; border-radius: 100px;">Admissions</a>
+                </div>
+            </div>
+            <div class="menu-btn" style="display: none; font-size: 1.8rem; cursor: pointer; color: inherit;"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="page-banner" style="background: var(--dark); padding: 150px 0 80px; color: white; text-align: center;">
+        <div class="container">
+            <h1 style="color: white; font-size: 3.5rem;">Our Gallery</h1>
+            <p style="opacity: 0.8; font-size: 1.2rem;">Capturing moments of joy, discovery, and growth.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-main section">
+        <div class="container">
+            <!-- Filter placeholder -->
+            <div class="text-center" style="margin-bottom: 40px;">
+                <div class="gallery-filters" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <button class="btn btn-secondary filter-btn active" data-filter="all">All Photos</button>
+                    <button class="btn btn-outline filter-btn" data-filter="campus" style="color: var(--dark-gray); border-color: var(--gray);">Campus</button>
+                    <button class="btn btn-outline filter-btn" data-filter="events" style="color: var(--dark-gray); border-color: var(--gray);">Events</button>
+                    <button class="btn btn-outline filter-btn" data-filter="drives" style="color: var(--dark-gray); border-color: var(--gray);">Education Drives</button>
+                    <button class="btn btn-outline filter-btn" data-filter="activities" style="color: var(--dark-gray); border-color: var(--gray);">Activities</button>
+                </div>
+            </div>
+
+            <div class="grid grid-3 gallery-grid stagger-container">
+                <div class="animate-child gallery-item img-zoom-container" data-category="campus"><img src="assets/1.jpg" alt="Campus"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="activities"><img src="assets/2.jpg" alt="Activities"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="events"><img src="assets/3.jpg" alt="Events"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives1.webp" alt="Education Drive"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives2.webp" alt="Education Drive"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="activities"><img src="assets/4.jpg" alt="Activities"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="campus"><img src="assets/5.jpg" alt="Campus"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives3.webp" alt="Education Drive"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="events"><img src="assets/7.jpg" alt="Events"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives4.webp" alt="Education Drive"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="activities"><img src="assets/9.jpg" alt="Activities"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="campus"><img src="assets/10.jpg" alt="Campus"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives5.webp" alt="Education Drive"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="activities"><img src="assets/11.jpg" alt="Activities"></div>
+                <div class="animate-child gallery-item img-zoom-container" data-category="drives"><img src="assets/edudrive/edudrives6.webp" alt="Education Drive"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Contact + Footer - Closure -->
+    <footer style="background: #000; color: white; padding: 100px 0 40px;">
+        <div class="container">
+            <div class="footer-grid" style="grid-template-columns: 2fr 1fr 1fr 1.5fr; display: grid; gap: 80px; margin-bottom: 80px;">
+                <div class="footer-content">
+                    <div class="logo" style="margin-bottom: 32px; color: white;">
+                        <img src="assets/images/logo.jpg" alt="Froebel Logo" style="filter: brightness(0) invert(1); height: 50px;">
+                        <span>FROEBEL SCHOOL</span>
+                    </div>
+                    <p style="opacity: 0.5; font-size: 0.95rem; line-height: 1.8; margin-bottom: 32px;">Dedicated to nurturing young minds through a balanced approach of academic excellence and co-curricular development.</p>
+                </div>
+                <div class="footer-content">
+                    <h4 style="color: white; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 32px;">Explore</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 16px; list-style: none;">
+                        <li><a href="about.html" style="opacity: 0.5; transition: 0.3s; font-size: 0.9rem;">Our Story</a></li>
+                        <li><a href="academics.html" style="opacity: 0.5; transition: 0.3s; font-size: 0.9rem;">Academics</a></li>
+                        <li><a href="gallery.html" style="opacity: 0.5; transition: 0.3s; font-size: 0.9rem;">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-content">
+                    <h4 style="color: white; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 32px;">Portals</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 16px; list-style: none;">
+                        <li><a href="admissions.html" style="opacity: 0.5; transition: 0.3s; font-size: 0.9rem;">Admissions</a></li>
+                        <li><a href="contact.html" style="opacity: 0.5; transition: 0.3s; font-size: 0.9rem;">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-content">
+                    <h4 style="color: white; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 32px;">Reach Us</h4>
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <a href="tel:+9194190XXXXX" style="display: flex; align-items: center; gap: 12px; color: white; opacity: 0.6; font-size: 0.9rem;"><i class="fas fa-phone-alt"></i> +91 94190 XXX XX</a>
+                        <p style="display: flex; align-items: center; gap: 12px; color: white; opacity: 0.6; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Gulshan Abad, K.P Road, Anantnag, J&K</p>
+                        <a href="https://wa.me/9194190XXXXX" style="display: inline-flex; align-items: center; gap: 12px; background: #25D366; color: white; padding: 12px 24px; border-radius: 8px; font-weight: 700; width: fit-content;"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div style="padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center; opacity: 0.4; font-size: 0.8rem;">
+                <p>&copy; 2026 Froebel School. All Rights Reserved.</p>
+                <p>Nurturing Potential Since 2015</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
